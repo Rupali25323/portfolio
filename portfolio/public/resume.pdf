@@ -1,0 +1,59 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj
+4 0 obj << /Length 1650 >> stream
+BT
+/F2 18 Tf 50 740 Td (RUPALI ROKADE) Tj
+/F1 10 Tf 0 -18 Td (Junior Full Stack Developer | React.js, Node.js, MySQL) Tj
+0 -14 Td (Pune, Maharashtra | +91 9730719610 | rupalirokade97@gmail.com) Tj
+0 -10 Td (LinkedIn: linkedin.com/in/rupali-rokade1997 | GitHub: github.com/Rupali25323) Tj
+0 -22 Td /F2 11 Tf (PROFESSIONAL SUMMARY) Tj
+0 -14 Td /F1 9 Tf (Software Developer \(Full Stack\) at Sprintofy, Pune, with 1 year of full-time experience \(since Dec 2025\)) Tj
+0 -12 Td (after a 6-month Full Stack Developer internship \(Mar-Aug 2025\). Strong in React.js, JavaScript \(ES6+\),) Tj
+0 -12 Td (responsive UI, REST APIs, Node.js, Express.js and MySQL. Works on client-side ERP/CRM application.) Tj
+0 -20 Td /F2 11 Tf (TECHNICAL SKILLS) Tj
+0 -14 Td /F1 9 Tf (Frontend: React.js, JavaScript \(ES6+\), HTML5, CSS3, Responsive Web Design, Bootstrap, Tailwind CSS) Tj
+0 -12 Td (Backend: Node.js, Express.js, REST API Integration, Axios, Fetch API, JSON) Tj
+0 -12 Td (Database: MySQL, SQL Queries, CRUD Operations, Table Creation, Database Design \(fundamentals\)) Tj
+0 -12 Td (Working Knowledge: TypeScript, Redux Toolkit) Tj
+0 -12 Td (ERP/CRM: Lead Management, Sales, Inventory, Procurement, Kanban Pipelines, RBAC) Tj
+0 -12 Td (Tools: Git, GitHub, Postman, VS Code, MySQL Workbench, Figma) Tj
+0 -20 Td /F2 11 Tf (PROFESSIONAL EXPERIENCE) Tj
+0 -14 Td /F2 9 Tf (Patoda Technologies Pvt Ltd \(Sprintofy\), Pune) Tj
+0 -12 Td /F1 9 Tf (Software Developer \(Full Stack: React.js, Node.js, MySQL\) | Dec 2025 - Present) Tj
+0 -12 Td (- Develop React.js interfaces and reusable components for ERP/CRM \(Lead, Sales, Inventory, Procurement\).) Tj
+0 -12 Td (- Integrate React front end with REST APIs using Axios/JSON; test endpoints with Postman.) Tj
+0 -12 Td (- Write Node.js/Express.js backend code, create MySQL tables, SQL queries and CRUD operations.) Tj
+0 -12 Td (- Implement Kanban-based lead management for sales and service pipelines.) Tj
+0 -12 Td (- Work on RBAC for 5 roles: Super Admin, Admin, Sales, Operator and Technician.) Tj
+0 -14 Td (Full Stack Developer Intern | Mar 2025 - Aug 2025) Tj
+0 -12 Td (- Built responsive business websites using HTML5, CSS3, JavaScript and React.js.) Tj
+0 -12 Td (- Converted requirements into reusable UI components and responsive layouts.) Tj
+0 -14 Td (Career Break \(Family Responsibilities\) | 2019 - Feb 2025) Tj
+0 -20 Td /F2 11 Tf (PROJECTS) Tj
+0 -14 Td /F1 9 Tf (ERP/CRM Client Application \(Sprintofy\) - React.js, Node.js, Express.js, MySQL) Tj
+0 -12 Td (Dynamic Business Landing Pages - React.js, JavaScript, JSON) Tj
+0 -20 Td /F2 11 Tf (EDUCATION) Tj
+0 -14 Td /F1 9 Tf (B.E. Electronics and Telecommunication, Bharati Vidyapeeth's College of Engg for Women, SPPU | 2016-2019) Tj
+0 -12 Td (Diploma, Electronics and Telecommunication, MSBTE | 2013-2016) Tj
+0 -20 Td /F2 11 Tf (CERTIFICATIONS & LANGUAGES) Tj
+0 -14 Td /F1 9 Tf (Internship Certificate - Sprintofy \(Mar-Aug 2025\) | React and Redux | Foundations of Web Development) Tj
+0 -12 Td (Languages: English, Hindi, Marathi) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+xref
+0 7
+0000000000 65535 f 
+0000000010 00000 n 
+0000000062 00000 n 
+0000000119 00000 n 
+0000000271 00000 n 
+0000001974 00000 n 
+0000002041 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+2113
+%%EOF
